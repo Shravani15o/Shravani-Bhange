@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Shravani Bhange
+# 👋 Hi, I'm Shravani Ganeshrao Bhange
 
 🎓 B.Tech CSE Student (3rd Year)  
 💻 Aspiring Software Developer  
